@@ -1,0 +1,18 @@
+== Árvore montada com 50, 30, 70, 20, 40, 60, 80 ==
+Pré-ordem: 50 30 20 40 70 60 80 
+Em-ordem:  20 30 40 50 60 70 80 
+Pós-ordem: 20 40 30 60 80 70 50 
+Altura: 3 (7 nós em só 3 níveis)
+
+Inserindo o 30 de novo -> em-ordem: 20 30 40 50 60 70 80 
+
+Buscar 60: encontrado
+Buscar 65: não encontrado
+
+Remove 20 (caso 1: folha)       -> em-ordem: 30 40 50 60 70 80 
+Remove 30 (caso 2: um filho)    -> em-ordem: 40 50 60 70 80 
+Remove 50 (caso 3: dois filhos) -> em-ordem: 40 60 70 80 
+Nova raiz: 60
+
+== Inserindo em ordem: 10, 20, 30, 40, 50 ==
+Altura da árvore: 5 (virou uma lista!)
