@@ -3,8 +3,7 @@
 Trabalho em vídeo de **Estruturas de Dados 2**, **Unipê**, com o **Prof. Ed**.
 Tema escolhido: **Árvore Binária de Busca (BST)**.
 
-![Cenas do vídeo: busca, remoção, percursos e código](<img width="1200" height="344" alt="image" src="https://github.com/user-attachments/assets/7ee9dac7-2dba-4578-8a30-eb989b9fd3d9" />
-)
+<img width="1200" alt="Cenas do vídeo: busca, remoção, percursos e código" src="https://github.com/user-attachments/assets/7ee9dac7-2dba-4578-8a30-eb989b9fd3d9" />
 
 ## 🎬 Vídeo
 
